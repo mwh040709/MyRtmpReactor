@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(pip install *)",
+      "Bash(python3 *)",
+      "Bash(where python *)",
+      "Bash(python *)",
+      "Read(//d//**)",
+      "Bash(find /d -maxdepth 3 -type d -name \"Myreactor\")",
+      "Bash(wsl *)"
+    ]
+  }
+}

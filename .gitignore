@@ -1,0 +1,19 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.a
+
+# 可执行文件
+Myreactor/myclient
+Myreactor/mytcpepoll
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
